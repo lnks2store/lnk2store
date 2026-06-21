@@ -1,0 +1,30 @@
+{
+  "project_root": "D:\\apps\\lnk2store_platform",
+  "project_name": "lnk2store_platform",
+  "languages": [
+    "unknown"
+  ],
+  "framework": {
+    "name": "django"
+  },
+  "package_manager": "unknown",
+  "build_commands": [],
+  "test": {
+    "runner": "unknown",
+    "command": ""
+  },
+  "lint_format": {
+    "linters": [],
+    "formatters": []
+  },
+  "deployment": "unknown",
+  "key_directories": [
+    "static"
+  ],
+  "recommended_skills": [
+    "django-pro",
+    "python-pro",
+    "code-review-and-quality",
+    "systematic-debugging"
+  ]
+}
